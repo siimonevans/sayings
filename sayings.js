@@ -771,4 +771,5 @@ const QUOTES = [
   { author: "Chris L", saying: "cheeky prawn in the crumble" },
   { author: "Alice", saying: "anything from the SEO trolley dear?" },
   { author: "pv", saying: "I'd snog that for a dollar" },
+  { author: "Neal", saying: "Dickens in Speedos, I'd be there for that" },
 ];

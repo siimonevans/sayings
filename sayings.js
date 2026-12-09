@@ -770,4 +770,5 @@ const QUOTES = [
   { author: "Millie", saying: "food is always a priority" },
   { author: "Chris L", saying: "cheeky prawn in the crumble" },
   { author: "Alice", saying: "anything from the SEO trolley dear?" },
+  { author: "pv", saying: "I'd snog that for a dollar" },
 ];

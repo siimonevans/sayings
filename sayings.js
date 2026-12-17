@@ -772,4 +772,5 @@ const QUOTES = [
   { author: "Alice", saying: "anything from the SEO trolley dear?" },
   { author: "pv", saying: "I'd snog that for a dollar" },
   { author: "Neal", saying: "Dickens in Speedos, I'd be there for that" },
+  { author: "Nick S", saying: "A mixture of familiar and bewildering" },
 ];
